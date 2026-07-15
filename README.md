@@ -1,2 +1,2 @@
 # Hello-Python
-learning
+Learning is Fun.
